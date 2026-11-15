@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kamo": {
+      "type": "http",
+      "url": "https://mcp.kamo.school/mcp"
+    }
+  }
+}

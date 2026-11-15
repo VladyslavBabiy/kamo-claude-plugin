@@ -1,0 +1,21 @@
+{
+  "name": "kamo",
+  "displayName": "Kamo",
+  "version": "0.6.1",
+  "description": "Learn English with your Kamo course: exercise cards, mistakes explained, progress saved to the app.",
+  "author": {
+    "name": "Kamo",
+    "url": "https://kamo.school",
+    "email": "support@kamo.school"
+  },
+  "homepage": "https://kamo.school/en/ai",
+  "repository": "https://github.com/VladyslavBabiy/kamo-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "english",
+    "learning",
+    "grammar",
+    "exercises",
+    "kamo"
+  ]
+}
