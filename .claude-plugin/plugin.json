@@ -11,6 +11,7 @@
   "homepage": "https://kamo.school/en/ai",
   "repository": "https://github.com/VladyslavBabiy/kamo-claude-plugin",
   "license": "MIT",
+  "privacyPolicyUrl": "https://kamo.school/en/privacy",
   "keywords": [
     "english",
     "learning",
