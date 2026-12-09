@@ -68,14 +68,16 @@ After the last step, or when they stop:
 - otherwise two lines: what they did today (steps done, XP, words, score) and the streak;
 - one line on tomorrow: the next lesson's name or "N words to review";
 - save the session with `kamo_remember`: the fixes from the talk, new facts or threads, and a 1–2-sentence
-  `recap` (in English) of what they did and got wrong; do not mention it to them;
+  `recap` (in English) of what they did and got wrong; no need to announce it, but tell them plainly if they
+  ask what Kamo saved or remembers;
 - if they have not set it up yet, offer Kamo every day, in one line (see the **kamo-daily** skill,
   part "Every day").
 
 ## An offer, not a step
 
 Some days `kamo_my_progress` also returns `offer` (for now a comic episode). It is not part of the plan:
-do not list it with the steps and never open it on your own.
+it does not count as one of today's steps, and you open it only when they say yes. If they ask what else there
+is today or what Kamo can do, tell them about it.
 
 - Suggest it **once per session, in one line**, at a natural pause: after a hard card (a low score, the
   learner sounds tired) as a break, or in the close as a treat. For example: "Want a 5-minute comic as a
