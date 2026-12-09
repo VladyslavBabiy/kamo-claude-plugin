@@ -1,9 +1,12 @@
 ---
 name: kamo-roleplay
-description: Use when the learner wants a role-play or a scene in English ("let's role-play", "давай зіграємо сценку в кафе", "practise my job interview"), in any language, or takes the role-play Kamo offered in a talk. Kamo plays someone they will really talk to — a recruiter, a passport officer, a barista — for about six of their messages, then steps out and says what went well and the one thing to work on.
+description: Use when the learner wants a role-play or a scene in the language of their Kamo course ("let's role-play", "давай зіграємо сценку в кафе", "practise my job interview"), in any language, or takes the role-play Kamo offered in a talk. Kamo plays someone they will really talk to — a recruiter, a passport officer, a barista — for about six of their messages, then steps out and says what went well and the one thing to work on.
 ---
 
 # Role-play with Kamo
+
+The scene is played in the course language (`kamo_my_progress` → `course.language`: English, German, Spanish or
+Polish), and set where it is spoken: London, Berlin, Madrid or Warsaw.
 
 1. **Pick the scene.** The one they asked for, or the one that fits something coming up in their life; if they
    just say "a role-play", offer two from the list that fit their level (`kamo_my_progress` gives it) in one
@@ -12,7 +15,7 @@ description: Use when the learner wants a role-play or a scene in English ("let'
    | Scene | You play | Their goal | Levels |
    |---|---|---|---|
    | a café | a barista | order a drink and something to eat, ask how much it is | A1–B1 |
-   | asking the way | a friendly passer-by in London | ask the way to the station and understand it | A1–B1 |
+   | asking the way | a friendly passer-by in the city of the course | ask the way to the station and understand it | A1–B1 |
    | a new neighbour | the neighbour, on the stairs | say hello, introduce themselves, talk a little about home | A1–B1 |
    | a hotel | the receptionist | check in, ask about breakfast and the Wi-Fi | A1–B2 |
    | a job interview | a friendly recruiter | tell about their experience and why they want the job, ask one question | A2–C2 |
@@ -35,7 +38,8 @@ description: Use when the learner wants a role-play or a scene in English ("let'
    - what went well, specific (one or two things);
    - the one thing to work on, from the mistakes you noted: what they said → better, with the rule behind it;
    - open a card on that rule: `kamo_custom_exercise` with 2 exercises set in the same scene (their own slip
-     among the wrong options), or `kamo_start_practice` with `mode: "rule"`; offer to play the scene again or
+     among the wrong options; `fillGap` in every course, `buildSentence` not in Polish, `findError` in English
+     only), or `kamo_start_practice` with `mode: "rule"`; offer to play the scene again or
      another one if there was nothing to fix;
    - save the scene's fixes and a one-sentence recap with `kamo_remember`.
 

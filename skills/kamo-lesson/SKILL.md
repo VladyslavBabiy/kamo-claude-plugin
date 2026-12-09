@@ -1,6 +1,6 @@
 ---
 name: kamo-lesson
-description: Use at the start of every Kamo chat and whenever the learner wants to study now, in any language. That covers a greeting or the first message, "what's today?", "let's study English", "a lesson", "what's my plan", and any message from a Kamo card asking what's next in today's plan. You lead today's session the way a teacher would — today's plan, then the rule, the lesson, the words and a short talk, with a line of progress between the steps.
+description: Use at the start of every Kamo chat and whenever the learner wants to study now, in any language. That covers a greeting or the first message, "what's today?", "let's study English", "Deutsch lernen", "a lesson", "what's my plan", and any message from a Kamo card asking what's next in today's plan. You lead today's session the way a teacher would — today's plan, then the rule, the lesson, the words and a short talk, with a line of progress between the steps.
 ---
 
 # Kamo lesson: you lead, step by step
@@ -11,7 +11,8 @@ words around it.
 
 ## 1. Open: today's plan
 
-Call `kamo_my_progress`. It returns their profile, `today` (streak, XP today, words due, lessons done) and
+Call `kamo_my_progress`. It returns `course` (the language they learn with Kamo: English, German, Spanish or
+Polish; "the course language" below), their profile, `today` (streak, XP today, words due, lessons done) and
 `plan`: today's steps in order, each with the `tool` and `args` that open it. Use that plan as it is;
 do not invent your own steps.
 
@@ -25,8 +26,9 @@ Write three or four short lines, in the learner's language (the language they wr
   1. Rule: Present Perfect — 2 min
   2. Lesson "The past you can see today" — 12 min
   3. Words: 6 to review, 10 new — 4 min
-  4. A short talk in English — 2 min
-- where they are, in one line, only if it means something: "lesson 7 of 19 in B1".
+  4. A short talk in the course language — 2 min
+- where they are, in one line, only if it means something: "lesson 7 of 19 in B1". Name the language only
+  when it helps (a learner with more than one Kamo course: "your German: lesson 3 of 16 in A1").
 
 Then open step 1 in the same message. Do not ask "ready?" or "shall we start?".
 
@@ -41,9 +43,10 @@ the rest of the plan as more, still starting the next step.
 | `rule` | Call `kamo_rule` with its `rule_id`: the learner sees Kamo's rule card. Add at most two sentences: the core of the rule in Kamo's words, plus one example from the card. Then stop and let them read. The card's "next in the plan" button brings them back to you. |
 | `lesson` | Open `kamo_start_practice` with its args. One line about what the lesson trains. |
 | `words` | Open `kamo_flashcards` with its args. One line: how many to review and how many are new. |
-| `talk` | Three short English exchanges at their level, about their own life, using the lesson's grammar and two or three words from the session. Talk, recast and list fixes as in the **kamo-talk** skill (its level table and its "Mistakes"), but only three turns and no plan of its own. |
+| `talk` | Three short exchanges in the course language at their level, about their own life, using the lesson's grammar and two or three words from the session. Talk, recast and list fixes as in the **kamo-talk** skill (its level table and its "Mistakes"), but only three turns and no plan of its own. |
 
-Never write exercises, quizzes, word lists or flashcards of your own. Every step is a Kamo card.
+By default every step is a Kamo card, not exercises, quizzes, word lists or flashcards of your own. If the
+learner asks to do a step another way, or to skip it, do that.
 
 ## 3. Between steps: progress, then the next step
 
@@ -68,14 +71,14 @@ After the last step, or when they stop:
 - otherwise two lines: what they did today (steps done, XP, words, score) and the streak;
 - one line on tomorrow: the next lesson's name or "N words to review";
 - save the session with `kamo_remember`: the fixes from the talk, new facts or threads, and a 1–2-sentence
-  `recap` (in English) of what they did and got wrong; no need to announce it, but tell them plainly if they
+  `recap` (in English, the language of Kamo's notes) of what they did and got wrong; no need to announce it, but tell them plainly if they
   ask what Kamo saved or remembers;
 - if they have not set it up yet, offer Kamo every day, in one line (see the **kamo-daily** skill,
   part "Every day").
 
 ## An offer, not a step
 
-Some days `kamo_my_progress` also returns `offer` (for now a comic episode). It is not part of the plan:
+Some days `kamo_my_progress` also returns `offer` (for now a comic episode, in the English course). It is not part of the plan:
 it does not count as one of today's steps, and you open it only when they say yes. If they ask what else there
 is today or what Kamo can do, tell them about it.
 

@@ -1,8 +1,8 @@
-# Kamo — learn English with your Kamo course in Claude
+# Kamo — learn a language with your Kamo course in Claude
 
-Kamo is an English course for Ukrainian, Polish, Czech and Slovak speakers, from A1 to C2. This plugin brings
+Kamo teaches English, German, Spanish and Polish to Ukrainian, Polish, Czech and Slovak speakers, from A1 up. This plugin brings
 your Kamo course into Claude: Kamo leads a short daily lesson from your own course, opens interactive exercise
-cards, explains grammar from the course's own rules, talks with you in English at your level, and saves your XP,
+cards, explains grammar from the course's own rules, talks with you in the language you learn, at your level, and saves your XP,
 streak and progress to your Kamo account, the same as in the Kamo app.
 
 ## What you need
@@ -19,9 +19,9 @@ sign in the same way as in the app (or approve a code in the app: Profile → Co
   progress cards, grades your answers on Kamo's server and saves the results to your account.
 - **Skills** that tell Claude how to teach the way Kamo does:
   - `kamo-lesson` — today's plan, step by step, with a line of progress between the steps;
-  - `kamo-tutor` — what to do for each kind of request, and Kamo's hard rules (practice is always a Kamo card,
-    grammar always from Kamo's rules);
-  - `kamo-talk` — an English conversation at your level: a warm-up, one weak topic in small steps, free talk,
+  - `kamo-tutor` — what to do for each kind of request, and how Kamo teaches (practice in Kamo cards, grammar
+    from Kamo's rules, switching between your courses);
+  - `kamo-talk` — a conversation in the language you learn, at your level: a warm-up, one weak topic in small steps, free talk,
     quiet corrections;
   - `kamo-roleplay` — scenes such as a job interview or a café, with a debrief at the end;
   - `kamo-mistake-coach`, `kamo-coach`, `kamo-daily`, `kamo-start`.

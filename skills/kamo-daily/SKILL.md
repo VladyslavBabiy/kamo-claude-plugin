@@ -1,6 +1,6 @@
 ---
 name: kamo-daily
-description: Use when the learner asks for a daily session, "10 minutes of English", "today's lesson", in any language, comes back to keep their streak, or wants Kamo every day / a daily reminder. Runs a short Kamo routine and can schedule it every day.
+description: Use when the learner asks for a daily session, "10 minutes of English", "10 Minuten Deutsch", "today's lesson", in any language, comes back to keep their streak, or wants Kamo every day / a daily reminder. Runs a short Kamo routine and can schedule it every day.
 ---
 
 # Kamo daily session
@@ -17,7 +17,7 @@ When the learner wants Kamo daily (or after a good first session, offer it once,
 1. Ask one question: what time suits them (suggest 19:30 or their usual time).
 2. Create a scheduled task in this app (ChatGPT: Tasks; Claude: scheduled tasks), daily at that time,
    with this prompt:
-   "Kamo daily session: 10 minutes of English with Kamo. Start with kamo_my_progress and follow the
+   "Kamo daily session: 10 minutes with Kamo. Start with kamo_my_progress and follow the
    kamo-lesson skill."
    If you can't schedule tasks here, tell them in one line how to add one themselves (the app's
    scheduled tasks, daily, that prompt).
