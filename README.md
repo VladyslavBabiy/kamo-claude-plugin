@@ -9,13 +9,12 @@ streak and progress to your Kamo account, the same as in the Kamo app.
 
 A free Kamo account. Install Kamo from the [App Store](https://apps.apple.com/app/id6826158483) or
 [Google Play](https://play.google.com/store/apps/details?id=school.kamo.app) and sign in with Google or Apple.
-When you first use the plugin, Claude asks you to connect Kamo: a Kamo page opens at mcp.kamo.school, where you
+When you first use the plugin, Claude asks you to connect Kamo: a Kamo page opens, where you
 sign in the same way as in the app (or approve a code in the app: Profile → Connect an AI).
 
 ## What it includes
 
-- **The Kamo connector** (`.mcp.json`): the remote MCP server at `https://mcp.kamo.school/mcp`, with OAuth
-  sign-in. It gives Claude your level, progress and today's plan, opens exercise, word, rule, flashcard, comic and
+- **The Kamo connector**: Kamo's remote MCP server, with OAuth sign-in. It gives Claude your level, progress and today's plan, opens exercise, word, rule, flashcard, comic and
   progress cards, grades your answers on Kamo's server and saves the results to your account.
 - **Skills** that tell Claude how to teach the way Kamo does:
   - `kamo-lesson` — today's plan, step by step, with a line of progress between the steps;
